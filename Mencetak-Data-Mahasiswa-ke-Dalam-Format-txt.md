@@ -1,0 +1,1 @@
+<img width="960" alt="Screenshot 2024-03-27 044330" src="https://github.com/ibnusahrulanwar/Ibnu-Sahrul-Anwar-1IKKA---Algoritma-Pemrograman-dan-Struktur-Data/assets/164368599/eb31b23e-435a-41db-9bfe-55f2cab0beca">
