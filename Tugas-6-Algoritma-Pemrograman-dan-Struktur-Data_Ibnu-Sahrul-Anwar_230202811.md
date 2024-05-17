@@ -1,6 +1,9 @@
-Tugas 1
+Tugas 1 Membuat Program Nilai Mahasiswa
 
 **A. Notasi Algoritma Naratif Dskriptif dan Flowchart**
+
+[Tugas 6 Program Menghitung Nilai Mahasiswa.docx](https://github.com/ibnusahrulanwar/Tugas-Ibnu-Sahrul-Anwar-1IKKA---Algoritma-Pemrograman-dan-Struktur-Data/files/15354173/Tugas.6.Program.Menghitung.Nilai.Mahasiswa.docx)
+
 
 **B. Notasi Algoritma Pseudo Code**
 
