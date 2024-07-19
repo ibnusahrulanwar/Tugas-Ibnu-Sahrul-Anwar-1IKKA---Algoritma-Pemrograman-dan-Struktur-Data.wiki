@@ -15,7 +15,7 @@ C.Notasi Algoritma Pseudo Code
      
      using namespace std;
      
-     // Struktur data untuk merepresentasikan satu kontak
+     // Struktur data untuk mempresentasikan satu kontak
      struct Kontak {
          int id;
          string nama;
