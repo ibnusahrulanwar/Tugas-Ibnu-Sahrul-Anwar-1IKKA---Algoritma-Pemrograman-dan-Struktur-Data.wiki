@@ -185,3 +185,18 @@ C.Notasi Algoritma Pseudo Code
      }
      
 D.Keluaran
+
+![image](https://github.com/user-attachments/assets/00d95f01-6ba9-4394-bb66-62c6391ebae2)
+
+![image](https://github.com/user-attachments/assets/63fdaed6-9d34-4057-b90f-24712faea3af)
+
+![image](https://github.com/user-attachments/assets/f5b39eac-cfed-40d9-a151-68e069788b41)
+
+![image](https://github.com/user-attachments/assets/1b822efd-b649-48b2-9e42-2e9201f02785)
+
+![image](https://github.com/user-attachments/assets/e8359d9e-7bcc-4ba6-a91b-1dfb496d2118)
+
+![image](https://github.com/user-attachments/assets/fa57f56e-5c55-4f08-b4db-fbdc8e6933e7)
+
+![image](https://github.com/user-attachments/assets/a5ad6b46-fd7d-416e-896f-2feb5ae459ab)
+
